@@ -40,12 +40,12 @@
 		<name>Allrounder Template</name>
 		<element>allrounder</element>
 		<type>template</type>
-		<version>6.1.0</version>
+		<version>6.1.1</version>
 		<client>site</client>
 			<changelogurl>https://www.bakual.net/update/tpl_allrounder-changelog.xml</changelogurl>
-		<infourl title="Allrounder Template 6.1.0">https://github.com/Bakual/Allrounder/releases/tag/6.1.0</infourl>
+		<infourl title="Allrounder Template 6.1.1">https://github.com/Bakual/Allrounder/releases/tag/6.1.1</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/Bakual/Allrounder/archive/refs/tags/6.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/Bakual/Allrounder/archive/refs/tags/6.1.1.zip</downloadurl>
 		</downloads>
 		<tags>
 			<tag>stable</tag>
@@ -53,6 +53,6 @@
 		<maintainer>Thomas Hunziker</maintainer>
 		<maintainerurl>https://www.sermonspeaker.net/</maintainerurl>
 		<targetplatform name="joomla" version="6.[0123456789]"/>
-		<sha256>3dacf77305329127f637d0168239b0210974ee85d550720d7cf89d552293848e</sha256>
+		<sha256>0a41acbb3bfdf8d8c387bce592cbbcff0425b20e15567c864d5a99da88e6d42c</sha256>
 	</update>
 </updates>
