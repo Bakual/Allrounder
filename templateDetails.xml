@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension version="6.0" type="template" client="site" method="upgrade">
 	<name>allrounder</name>
-	<creationDate>2026-11-24</creationDate>
+	<creationDate>2027-01-01</creationDate>
 	<author>Thomas Hunziker</author>
 	<authorEmail>bakual@bakual.net</authorEmail>
 	<authorUrl>https://www.bakual.net</authorUrl>
-	<copyright>(C) 2026</copyright>
+	<copyright>(C) 2027</copyright>
 	<license>https://www.gnu.org/licenses/gpl.html</license>
-	<version>6.1.0</version>
+	<version>6.1.1</version>
 	<description>TPL_ALLROUNDER_XML_DESCRIPTION</description>
 	<inheritable>1</inheritable>
 	<scriptfile>script.php</scriptfile>

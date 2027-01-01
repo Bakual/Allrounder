@@ -1,18 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
 	<changelog>
-		<element>com_sermonspeaker</element>
-		<type>component</type>
-		<version>6.1.0</version>
+		<element>allrounder</element>
+		<type>template</type>
+		<version>6.1.1</version>
 		<security>
 		</security>
 		<fix>
-			<item>Opacity now only makes the wrapper transparent, leaving childs alone.</item>
+			<item>Mediamanager looks better now</item>
 		</fix>
 		<language>
 		</language>
 		<addition>
-			<item>Added option to make images responsive by default</item>
 		</addition>
 		<change>
 		</change>
@@ -20,5 +19,16 @@
 		</remove>
 		<note>
 		</note>
+	</changelog>
+	<changelog>
+		<element>allrounder</element>
+		<type>template</type>
+		<version>6.1.0</version>
+		<fix>
+			<item>Opacity now only makes the wrapper transparent, leaving childs alone.</item>
+		</fix>
+		<addition>
+			<item>Added option to make images responsive by default</item>
+		</addition>
 	</changelog>
 </changelogs>
