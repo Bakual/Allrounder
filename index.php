@@ -65,11 +65,13 @@ $wa->addInlineStyle(':root {
   --bs-body-bg: ' . $bodyBackground . ';
   --bs-body-bg-rgb: ' . str_replace(['rgb(', ')'], '', $bodyBackground) . ';
   --bs-body-color: ' . $textColor . ';
+  --body-color: ' . $textColor . ';
   --bs-body-color-rgb: ' . str_replace(['rgb(', ')'], '', $textColor) . ';
   --bs-body-font-size: ' . $params->get('baseFontSize', '1rem') . ';
   --bs-body-line-height: ' . $params->get('baseLineHeight', '1.5') . ';
   ' . $sansFontFamily . ';
   --allrounder-link-color: ' . $params->get('linkColor', '#a52a2a') . ';
+  --link-color: ' . $params->get('linkColor', '#a52a2a') . ';
   --allrounder-logo-color: ' . $params->get('logoColor', '#0299DC') . ';
   --allrounder-slogan-color: ' . $params->get('sloganColor', '#FF2402') . ';
   --allrounder-wrapper-bg-color: ' . $params->get('wrapperBgColor', 'rgba(239, 239, 239, 1)') . ';

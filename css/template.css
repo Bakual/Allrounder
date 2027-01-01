@@ -1,3 +1,17 @@
+/* Variablen */
+:root {
+  --hue: 214;
+  --template-bg-dark: hsl(var(--hue), 40%, 20%);
+  --template-bg-dark-3: hsl(var(--hue), 40%, 97%);
+  --template-bg-dark-5: hsl(var(--hue), 40%, 95%);
+  --template-bg-dark-7: hsl(var(--hue), 40%, 93%);
+  --template-bg-dark-10: hsl(var(--hue), 40%, 90%);
+  --template-bg-dark-50: hsl(var(--hue), 40%, 50%);
+  --template-bg-dark-60: hsl(var(--hue), 40%, 40%);
+  --template-bg-dark-80: hsl(var(--hue), 40%, 20%);
+  --gray-400: #ced4da;
+}
+
 /* Verified Diverses */
 a {
   color: var(--allrounder-link-color);
